@@ -6,4 +6,5 @@
 - ノート画面でノートを編集したい
 - Web View 描画時に進捗状況を表示したい
 - バックアップをとりたい
-
+- TableView, GestureRecognizer のテスト
+- UITest
